@@ -11,9 +11,9 @@ Python 3 standard library only; no network, no input files.
 import os
 
 ENTRY = (
-    "SOL digests the $62.35 washout inside $65.40-$68.60 tomorrow, "
-    "pinning near $67 as buyers defend the spike low and sellers cap "
-    "the $69 rejection. "
+    "SOL closes tomorrow near $67, digesting the $62.35 washout inside "
+    "$65.40-$68.60 as buyers defend the spike low and sellers cap the "
+    "$69 rejection after $8-9B of churn. "
     "A 4H close above $69.20 or below $64.80 invalidates the range."
 )
 
